@@ -33,7 +33,7 @@ Al arrancar el programa escuchará una locución dándole la bienvenida. Si no l
 El funcionamiento de COMPI se basa en el uso de ''Mosaicos''. Los mosaicos son cuadrículas compuestas por diversos botones que al ser pulsados ejecutan una acción concreta, fundamentalmente componer un mensaje. Existen 3 tipos de mosaicos:
 
 
-* **Mosaico Inicial **: Es el mosaico de la ventana inicial y contiene pulsadores para las opciones más comunes como son crear un nuevo mosaico, abrir uno ya existente, pasar a pantalla completa o salir del programa. También permite ejecutar directamente algunas de las opciones de accesibilidad en caso de que esté instalados los [[applets de accesibilidad]]. Finalmente existen también un área reservada personalizable para enlaces rápidos a los mosaicos.
+* **Mosaico Inicial**: Es el mosaico de la ventana inicial y contiene pulsadores para las opciones más comunes como son crear un nuevo mosaico, abrir uno ya existente, pasar a pantalla completa o salir del programa. También permite ejecutar directamente algunas de las opciones de accesibilidad en caso de que esté instalados los [[applets de accesibilidad]]. Finalmente existen también un área reservada personalizable para enlaces rápidos a los mosaicos.
 * **Mosaicos normales**: Estos serán los archivos habituales que use el programa. Estarán compuesto por un número variable de botones y pueden ser modificados tanto en apariencia como en contenido.
 * **Mosaico de contactos**: Este mosaico especial se abrirá cuando desee enviar un mensaje vía correo electrónico. Debe ser inicializado con los nombres y las direcciones de correo de los destinatarios.
 
