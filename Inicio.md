@@ -1,4 +1,5 @@
-¿Qué es COMPI? =
+¿Qué es COMPI? 
+=
 
 COMPI es una herramienta diseñada para personas con discapacidades motoras y/o con dificultades para establecer una comunicación tanto oral como escrita con las personas que le rodean. Mediante el uso de pictogramas permite componer mensajes que posteriormente puede ser sintetizados verbalmente por el ordenador.
 
