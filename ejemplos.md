@@ -18,5 +18,5 @@ Si desea colaborar enviando sus propios mosaicos debe ponerse en contacto con el
 * [Estados de ánimo](http://forja.guadalinex.org/webs/compi/ejemplos/estados.mos)
 * [Colores](http://forja.guadalinex.org/webs/compi/ejemplos/colores.mos)
 
-*NOTA: Para descargar los ejemplos seleccione la opción"Guardar enlace como" al pinchar con el botón derecho. *
+_NOTA: Para descargar los ejemplos seleccione la opción"Guardar enlace como" al pinchar con el botón derecho._
 
