@@ -29,7 +29,7 @@ Tras la instalación se añadirá un lanzador para COMPI en el menú Aplicacione
 
 Al arrancar el programa escuchará una locución dándole la bienvenida. Si no la escucha es posible que haya algún problema con el sintetizador de voces de festival. Verá una ventana inicial similar a la siguiente:
 
-[[Image:inicio.png]]
+![](http://forja.guadalinex.org/webs/compi/capturas/inicio.png)
 El funcionamiento de COMPI se basa en el uso de ''Mosaicos''. Los mosaicos son cuadrículas compuestas por diversos botones que al ser pulsados ejecutan una acción concreta, fundamentalmente componer un mensaje. Existen 3 tipos de mosaicos:
 
 
@@ -42,7 +42,7 @@ Los mosaicos están compuestos pulsadores. La acción por defecto de los pulsado
 
 Los contenidos de los pulsadores que pueden ser editados son:
 
-[[Image:edit_pul.png]]
+![](http://forja.guadalinex.org/webs/compi/capturas/edit_pul.png)
 * **Nombre**: Será el nombre visible del botón y el contenido que se añada al área de mensaje. Se aconseja que terminen siempre con un espacio en blanco para poder formar frases coherentes. Se permite también personalizar la apariencia del mismo.
 * **Pronunciación**: La acción por defecto al pulsar un botón es que este campo se envíe al sintetizador de voces de festival.
 * **Sonido**: Al pulsar el botón se producirá el contenido del fichero mp3 u ogg que se haya seleccionado.
