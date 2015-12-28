@@ -4,7 +4,7 @@ Descarga COMPI
 
 Actualmente COMPI debe ser descargado desde la Forja del Software Libre de Guadalinex.
 
-[[Image:Logo-GForja.png]]
+![](http://forja.guadalinex.org/repositorio/themes/guada/images/Logo-GForja.png)
 Instala COMPI 
 =
 
